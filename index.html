@@ -1,0 +1,123 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="theme-color" content="#0b1020">
+  <meta name="description" content="Portofolio Ratna Dwi Puspita, mahasiswa Informatika UIN Sultan Maulana Hasanuddin Banten.">
+  <title>Ratna Dwi Puspita — Portfolio</title>
+  <style>
+    :root{--bg:#0b1020;--surface:#111a2e;--surface2:#15213a;--text:#f3f6ff;--muted:#a4b0c8;--line:#263551;--lime:#c8f169;--cyan:#7de1d0;--max:1100px}*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:86px}body{margin:0;background:radial-gradient(ellipse at 75% -10%,#253a58 0,transparent 38%),var(--bg);color:var(--text);font:16px/1.65 Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif}a{color:inherit;text-decoration:none}.wrap{width:min(var(--max),calc(100% - 44px));margin:auto}.topbar{position:sticky;top:0;z-index:10;background:#0b1020eF;backdrop-filter:blur(14px);border-bottom:1px solid #ffffff12}.nav{height:74px;display:flex;align-items:center;justify-content:space-between}.logo{font-weight:900;letter-spacing:.04em}.logo span{color:var(--lime)}.navlinks{display:flex;align-items:center;gap:25px;color:var(--muted);font-size:.9rem}.navlinks a:hover{color:var(--lime)}.navlinks .nav-cta{border:1px solid var(--line);border-radius:999px;padding:8px 14px;color:var(--text)}
+    .hero{min-height:610px;padding:84px 0 72px;display:grid;grid-template-columns:1.25fr .75fr;gap:70px;align-items:center}.tagline,.eyebrow{color:var(--lime);font-size:.78rem;font-weight:800;letter-spacing:.16em;text-transform:uppercase}.status{display:inline-flex;align-items:center;gap:8px;color:#d7e3f2;border:1px solid var(--line);background:#ffffff08;padding:7px 11px;border-radius:999px;font-size:.82rem}.dot{width:8px;height:8px;background:var(--lime);border-radius:50%;box-shadow:0 0 12px var(--lime)}h1{font-size:clamp(3.4rem,8vw,6.5rem);line-height:.94;letter-spacing:-.075em;margin:22px 0}.hero h1 span{color:var(--lime)}.lead{max-width:610px;color:var(--muted);font-size:1.12rem}.hero-actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:29px}.btn{display:inline-flex;align-items:center;gap:9px;padding:12px 18px;border-radius:12px;border:1px solid var(--line);font-weight:750;transition:.2s}.btn:hover{transform:translateY(-2px)}.btn-main{background:var(--lime);color:#10160b;border-color:var(--lime)}.visual{position:relative;aspect-ratio:.9;border-radius:30px;border:1px solid #ffffff16;background:linear-gradient(150deg,#233653,#121b30 70%);display:grid;place-items:center;overflow:hidden}.visual:before,.visual:after{content:"";position:absolute;border:1px solid #c8f16935;border-radius:50%;width:90%;aspect-ratio:1}.visual:after{width:65%;border-color:#7de1d033}.initials{font-size:clamp(6rem,14vw,10rem);font-weight:900;letter-spacing:-.1em;color:var(--lime);z-index:1;text-shadow:0 14px 50px #0008}.visual-label{position:absolute;bottom:20px;color:var(--muted);font-size:.75rem;text-transform:uppercase;letter-spacing:.14em;z-index:1}.float-note{position:absolute;left:-20px;bottom:65px;background:#111a2e;border:1px solid var(--line);border-radius:14px;padding:12px 16px;box-shadow:0 18px 45px #0005;color:var(--muted);font-size:.85rem}.float-note strong{display:block;color:var(--text)}
+    section.block{padding:72px 0}.section-top{margin-bottom:30px}.section-top h2{font-size:clamp(2rem,4vw,3rem);line-height:1.1;letter-spacing:-.055em;margin:8px 0}.section-top p{color:var(--muted);max-width:650px;margin:0}.about-grid{display:grid;grid-template-columns:.75fr 1.25fr;gap:42px;align-items:start}.about-panel,.skill-card,.timeline-card,.project-card,.edu-card,.contact-card{background:linear-gradient(145deg,#15213a,#10182b);border:1px solid var(--line);border-radius:20px}.about-panel{padding:26px}.about-panel .big{font-size:3rem;color:var(--lime);font-weight:900;line-height:1}.about-panel p{color:var(--muted);margin-bottom:0}.about-copy p{color:var(--muted);margin-top:0}.facts{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:18px}.fact{padding:14px;border-left:2px solid var(--lime);background:#ffffff06}.fact small{display:block;color:var(--muted)}.fact strong{font-size:.95rem}
+    .skills{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}.skill-card{padding:22px}.symbol{width:43px;height:43px;display:grid;place-items:center;border-radius:13px;background:#c8f16913;color:var(--lime);font-weight:900;font-size:1.2rem}.skill-card h3{margin:15px 0 5px}.skill-card p{margin:0;color:var(--muted);font-size:.92rem}.skill-card .badge{display:inline-block;margin-top:15px;border:1px solid #3c4b65;border-radius:999px;padding:4px 9px;color:#d5dfef;font-size:.75rem}
+    .timeline{display:grid;gap:14px}.timeline-card{padding:23px 25px;display:grid;grid-template-columns:175px 1fr;gap:24px}.timeline-date{color:var(--lime);font-size:.84rem;font-weight:800}.timeline-card h3{margin:0 0 3px;font-size:1.08rem}.timeline-card .place{color:#d7deeb;font-size:.9rem}.timeline-card p{color:var(--muted);margin:9px 0 0;font-size:.92rem}.empty-note{border:1px dashed #43516a;border-radius:18px;padding:20px 22px;color:var(--muted);background:#ffffff04}.empty-note strong{color:var(--text)}
+    .education{display:grid;grid-template-columns:1fr 1fr;gap:14px}.edu-card{padding:24px}.edu-card .period{color:var(--lime);font-size:.82rem;font-weight:800}.edu-card h3{margin:8px 0 4px}.edu-card p{margin:0;color:var(--muted)}.projects{display:grid;grid-template-columns:repeat(2,1fr);gap:16px}.project-card{padding:24px;min-height:205px;display:flex;flex-direction:column;justify-content:space-between}.project-no{color:var(--lime);font-size:.8rem;font-weight:850;letter-spacing:.12em}.project-card h3{font-size:1.25rem;margin:16px 0 5px}.project-card p{margin:0;color:var(--muted);font-size:.92rem}.project-foot{display:flex;gap:8px;flex-wrap:wrap;margin-top:18px}.pill{border:1px solid var(--line);border-radius:999px;color:#d6deed;padding:4px 10px;font-size:.78rem}.cert-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}.cert-card{background:linear-gradient(145deg,#15213a,#10182b);border:1px solid var(--line);border-radius:18px;padding:20px;display:flex;flex-direction:column;min-height:220px}
+    .cert-card .btn.btn-main{
+  position: relative;
+  overflow: hidden;
+  transition: transform .2s ease, box-shadow .2s ease;
+}
+.cert-card .btn.btn-main::after{
+  content:"";
+  position:absolute;
+  inset:-40px;
+  background: conic-gradient(from 180deg,
+    rgba(255,255,255,0) 0deg,
+    rgba(255,255,255,.35) 70deg,
+    rgba(200,241,105,0) 140deg,
+    rgba(255,255,255,0) 360deg);
+  opacity:0;
+  transform: translateX(-30%) rotate(0deg);
+  transition: opacity .2s ease;
+}
+.cert-card .btn.btn-main:hover{
+  transform: translateY(-3px);
+  box-shadow: 0 18px 45px rgba(0,0,0,.35);
+}
+.cert-card .btn.btn-main:hover::after{
+  opacity: .9;
+  animation: btnSweep 1s ease-in-out;
+}
+@keyframes btnSweep{
+  0%{ transform: translateX(-30%) rotate(0deg); }
+  100%{ transform: translateX(30%) rotate(360deg); }
+}.cert-card h3{font-size:1rem;line-height:1.35;margin:14px 0 7px}.cert-card p{font-size:.86rem;color:var(--muted);margin:0 0 18px}.cert-card .btn{margin-top:auto;justify-content:center;font-size:.84rem;padding:9px 12px}.cert-label{color:var(--lime);font-size:.72rem;font-weight:850;letter-spacing:.12em;text-transform:uppercase}
+    .project-card{
+  transition: transform .25s ease, box-shadow .25s ease, border-color .25s ease;
+}
+.project-card:hover{
+  transform: translateY(-6px);
+  box-shadow:
+    0 0 0 1px rgba(200,241,105,.30) inset,
+    0 22px 70px rgba(0,0,0,.35),
+    0 0 40px rgba(125,225,208,.12);
+}
+@keyframes softPulse{
+  0%,100%{ filter: drop-shadow(0 0 0 rgba(200,241,105,.0)); }
+  50%{ filter: drop-shadow(0 0 14px rgba(200,241,105,.18)); }
+}
+.project-card{
+  animation: softPulse 5s ease-in-out infinite;
+}
+    .contact{display:grid;grid-template-columns:.85fr 1.15fr;gap:35px;align-items:start}.contact-intro p{color:var(--muted)}.contact-list{display:grid;grid-template-columns:1fr 1fr;gap:12px}.contact-card{padding:17px;display:flex;gap:13px;align-items:center;transition:.2s;min-width:0}.contact-card:hover{border-color:#c8f16988;transform:translateY(-2px)}.contact-icon{flex:0 0 42px;height:42px;border-radius:12px;display:grid;place-items:center;background:#c8f16913;color:var(--lime);font-weight:900}.contact-card small{display:block;color:var(--muted)}.contact-card strong{display:block;font-size:.87rem;overflow-wrap:anywhere}.contact-card.disabled{opacity:.62}.footer{border-top:1px solid var(--line);padding:24px 0 35px;color:var(--muted);display:flex;justify-content:space-between;gap:16px;font-size:.85rem}
+    @media(max-width:800px){.navlinks{gap:14px}.hero{gap:35px;min-height:520px}.about-grid,.contact{grid-template-columns:1fr}.skills{grid-template-columns:1fr 1fr}.float-note{left:-8px}.timeline-card{grid-template-columns:130px 1fr}}
+    @media(max-width:600px){.wrap{width:calc(100% - 30px)}.nav{height:auto;min-height:68px;align-items:flex-start;padding:17px 0;gap:12px}.navlinks{justify-content:flex-end;flex-wrap:wrap;gap:8px 13px;font-size:.78rem}.navlinks .nav-cta{padding:5px 10px}.hero{grid-template-columns:1fr;padding:58px 0 40px;min-height:auto}.hero-copy{order:1}.visual{order:2;max-width:330px;aspect-ratio:1;margin:0 auto;width:100%}.hero h1{font-size:clamp(3.4rem,16vw,5.2rem)}section.block{padding:53px 0}.skills,.education,.projects,.cert-grid{grid-template-columns:1fr}.timeline-card{grid-template-columns:1fr;gap:6px;padding:19px}.contact-list{grid-template-columns:1fr}.facts{grid-template-columns:1fr 1fr}.footer{flex-direction:column}}
+    .visual .visual-label{
+  left:50%;
+  transform:translateX(-50%);
+  text-align:center;
+  z-index:2;
+}
+.visual .float-note{
+  left:16px; 
+  z-index:3;
+}
+.visual img.avatar{
+  width:100%;
+  height:100%;
+  object-fit:cover;
+  border-radius:50%;
+  border:1px solid #ffffff22;
+  box-shadow:0 18px 55px #0006;
+  z-index:1;
+  display:block;
+}
+  </style>
+</head>
+<body>
+  <header class="topbar"><nav class="wrap nav" aria-label="Navigasi utama"><a class="logo" href="#home">RATNA<span>.</span></a><div class="navlinks"><a href="#home">Dashboard</a><a href="#tentang">Tentang Saya</a><a href="#skill">Skill</a><a href="#pengalaman">Pengalaman</a><a href="#pendidikan">Pendidikan</a><a href="#proyek">Proyek</a><a href="#sertifikat">Sertifikat</a><a class="nav-cta" href="#kontak">Kontak ↗</a></div></nav></header>
+  <main>
+    <section class="wrap hero" id="home"><div class="hero-copy"><div class="status"><span class="dot"></span> Mahasiswa Informatika</div><h1>Ratna Dwi<br><span>Puspita.</span></h1><p class="lead">Halo! Saya mahasiswa Informatika di UIN Sultan Maulana Hasanuddin Banten. Saya sedang membangun pengetahuan dan pengalaman di bidang teknologi, satu proses belajar dan karya pada satu waktu.</p><div class="hero-actions"><a class="btn btn-main" href="#proyek">Lihat portofolio <span>↘</span></a><a class="btn" href="mailto:nanadwipuspita10@gmail.com">Hubungi saya <span>↗</span></a>
+    <a class="btn" href="CV Ratna.pdf" download>
+    Unduh CV ↓</a>
+    </div></div><div class="visual" aria-label="Foto profil Ratna Dwi Puspita"><img class="avatar" src="foto-nana.jpg" alt="Ratna Dwi Puspita" /><div class="visual-label">Informatika · Banten</div><div class="float-note"><strong>Terus belajar</strong>Terbuka untuk kesempatan baru</div></div></section>
+    <section class="block" id="tentang"><div class="wrap about-grid"><div class="about-panel"><div class="eyebrow">Tentang saya</div><div class="big">01</div><p>Mahasiswa Informatika yang antusias mengenal teknologi dan mengembangkan kemampuan.</p></div><div class="about-copy"><div class="section-top"><div class="eyebrow">Perkenalan</div><h2>Belajar hari ini,<br>berkarya esok hari.</h2></div><p>Saya Ratna Dwi Puspita, mahasiswa Informatika di UIN Sultan Maulana Hasanuddin Banten. Saya tertarik untuk terus mengeksplorasi dunia teknologi, mengasah kemampuan, dan menerapkan ilmu melalui proyek nyata.</p><p>Portofolio ini menjadi ruang untuk merangkum perjalanan belajar, proyek, dan pengalaman saya. Saya senang berkenalan dan terbuka untuk kolaborasi maupun kesempatan yang relevan.</p><div class="facts"><div class="fact"><small>Status</small><strong>Mahasiswa</strong></div><div class="fact"><small>Bidang</small><strong>Informatika</strong></div><div class="fact"><small>Kampus</small><strong>UIN SMH Banten</strong></div><div class="fact"><small>Domisili studi</small><strong>Banten</strong></div></div></div></div></section>
+    <section class="block" id="skill"><div class="wrap"><div class="section-top"><div class="eyebrow">Kemampuan</div><h2>Skill & tools.</h2><p>Tools dan teknologi yang pernah saya gunakan dalam kegiatan belajar dan mengerjakan tugas.</p></div><div class="skills"><article class="skill-card"><div class="symbol">DB</div><h3>Basis Data</h3><p>MySQL — digunakan untuk belajar dan mengelola basis data.</p><span class="badge">MySQL</span></article><article class="skill-card"><div class="symbol">&lt;/&gt;</div><h3>Web Development</h3><p>HTML dan CSS untuk menyusun struktur serta tampilan halaman web.</p><span class="badge">HTML · CSS</span></article><article class="skill-card"><div class="symbol">✦</div><h3>Tools & produktivitas</h3><p>VS Code, Figma, Draw.io, dan Microsoft Office untuk kebutuhan belajar, desain, diagram, serta dokumen.</p><span class="badge">VS Code · Figma · Draw.io · Microsoft Office</span></article></div></div></section>
+    <section class="block" id="pengalaman"><div class="wrap"><div class="section-top"><div class="eyebrow">Perjalanan</div><h2>Pengalaman & kegiatan.</h2><p>Pengalaman saya di bidang organisasi, kegiatan sosial, kepemiluan, olahraga, dan magang.</p></div><div class="timeline"><article class="timeline-card"><div class="timeline-date">Februari–Juli 2026 · 6 bulan</div><div><h3>Peserta Magang — Bidang HCIV</h3><div class="place">Pusat Riset Sains Data dan Informasi · BRIN</div><p>Melakukan riset, redesign antarmuka SIAKAD, dan membuat jurnal.</p></div></article><article class="timeline-card"><div class="timeline-date">2025–2026</div><div><h3>Ketua Departemen Kominfo</h3><div class="place">SEMA F-Sains</div></div></article><article class="timeline-card"><div class="timeline-date">2024–2025</div><div><h3>Anggota Departemen Kominfo</h3><div class="place">DEMA F-Sains</div></div></article><article class="timeline-card"><div class="timeline-date">2023</div><div><h3>Mentor & Anggota Divisi Lapangan</h3><div class="place">LDK</div></div></article><article class="timeline-card"><div class="timeline-date">2025</div><div><h3>Anggota Volunteer Media Sosial</h3><div class="place">Kegiatan volunteer</div></div></article><article class="timeline-card"><div class="timeline-date">2025</div><div><h3>Anggota KPPS & Pantarlih</h3><div class="place">Kegiatan kepemiluan</div></div></article><article class="timeline-card"><div class="timeline-date">2022–2024</div><div><h3>Atlet Olahraga Hockey</h3><div class="place">Kegiatan olahraga</div></div></article></div></div></section>
+    <section class="block" id="pendidikan"><div class="wrap"><div class="section-top"><div class="eyebrow">Pendidikan</div><h2>Riwayat pendidikan.</h2></div><div class="education"><article class="edu-card"><div class="period">2023–SEKARANG</div><h3>Informatika</h3><p>UIN Sultan Maulana Hasanuddin Banten</p><p>Mahasiswa</p></article><article class="edu-card"><div class="period">2020–2023</div><h3>SMA Negeri 6 Kabupaten Tangerang</h3><p>Pendidikan menengah atas</p></article><article class="edu-card"><div class="period">2017–2020</div><h3>MTsN 2 Tangerang</h3><p>Pendidikan menengah pertama</p></article><article class="edu-card"><div class="period">2011–2017</div><h3>SDN Kadongdong</h3><p>Pendidikan dasar</p></article></div></div></section>
+    <section class="block" id="proyek"><div class="wrap"><div class="section-top"><div class="eyebrow">Karya pilihan</div><h2>Proyek kuliah.</h2><p>Beberapa tugas dan proyek yang pernah saya kerjakan selama belajar Informatika.</p></div><div class="projects"><article class="project-card"><div><div class="project-no">PROYEK 01 · DESAIN ANTARMUKA</div><h3>Redesign Antarmuka SIAKAD</h3><p>Redesign antarmuka SIAKAD, dikerjakan secara mandiri menggunakan Figma.</p></div><div class="project-foot"><span class="pill">Figma</span><span class="pill">UI Design</span><a class="pill" href="https://www.figma.com/proto/uvVmJzD6dzYtpBfBzh3Hky/Prototype-SIAKAD?node-id=5-40&amp;p=f&amp;t=pbdexoFhln06UGOt-0&amp;scaling=scale-down&amp;content-scaling=fixed&amp;page-id=0%3A1&amp;starting-point-node-id=2%3A2" target="_blank" rel="noopener noreferrer">Lihat Prototype ↗</a></div></article><article class="project-card"><div><div class="project-no">PROYEK 02 · APLIKASI</div><h3>To-do List</h3><p>Membuat aplikasi to-do list sebagai salah satu tugas kuliah.</p></div><div class="project-foot"><span class="pill">Aplikasi To-do List</span></div></article>
+    <article class="project-card"><div><div class="project-no">PROYEK 03 · APLIKASI WEB</div><h3>Aplikasi Penjualan</h3><p>Membuat aplikasi penjualan menggunakan Laravel dengan fitur CRUD.</p></div><div class="project-foot"><span class="pill">Laravel</span><span class="pill">CRUD</span></div></article>
+    <article class="project-card">
+  <div>
+    <div class="project-no">PROYEK 04 · BUKTI DESAIN</div>
+    <h3>Desain Canva (Evidence)</h3>
+    <p>Bukti hasil desain yang dikerjakan menggunakan Canva (tautan folder Drive).</p>
+  </div>
+  <div class="project-foot">
+    <span class="pill">Canva</span>
+    <a
+      class="pill"
+      href="https://drive.google.com/drive/folders/12RIlWo-qF2HxleE0mmsbZm91W8MFcG9B?usp=sharing"
+      target="_blank"
+      rel="noopener noreferrer"
+    >
+      Buka Folder ↗
+    </a>
+  </div>
+</article></div></div></section>
+    <section class="block" id="sertifikat"><div class="wrap"><div class="section-top"><div class="eyebrow">Pengembangan diri</div><h2>Sertifikat & pelatihan.</h2><p>Pilih tombol untuk mengunduh sertifikat.</p></div><div class="cert-grid"><article class="cert-card"><span class="cert-label">Keamanan Siber</span><h3>Cyber Security Dasar</h3><p>ID-Networkers · Sertifikat berlaku hingga 2029</p><a class="btn btn-main" href="certificates/idn-cyber-security-dasar.pdf" download="Sertifikat-Cyber-Security-Dasar.pdf">Unduh sertifikat ↓</a></article><article class="cert-card"><span class="cert-label">Forum Ilmiah</span><h3>Forum Studi Ilmiah: Sistematika Kepenulisan Artikel Ilmiah</h3><p>DEMA F-Sains UIN SMH Banten · 2024</p><a class="btn btn-main" href="certificates/dema-forum-studi-ilmiah-2024.pdf" download="Sertifikat-Forum-Studi-Ilmiah-DEMA.pdf">Unduh sertifikat ↓</a></article><article class="cert-card"><span class="cert-label">Cloud & AI</span><h3>Belajar Dasar Cloud dan Gen AI di AWS</h3><p>Dicoding · 2025</p><a class="btn btn-main" href="certificates/dicoding-dasar-cloud-genai-aws-2025.pdf" download="Sertifikat-Dicoding-Cloud-GenAI-AWS.pdf">Unduh sertifikat ↓</a></article><article class="cert-card"><span class="cert-label">Pemrograman</span><h3>Belajar Dasar Pemrograman JavaScript</h3><p>Dicoding · 2025</p><a class="btn btn-main" href="certificates/dicoding-dasar-pemrograman-javascript-2025.pdf" download="Sertifikat-Dicoding-JavaScript.pdf">Unduh sertifikat ↓</a></article><article class="cert-card"><span class="cert-label">Sistem Operasi</span><h3>Belajar Linux dari Nol+</h3><p>ID-Networkers · Sertifikat berlaku hingga 2029</p><a class="btn btn-main" href="certificates/idn-linux-dari-nol-plus.pdf" download="Sertifikat-Linux-Dari-Nol-Plus.pdf">Unduh sertifikat ↓</a></article><article class="cert-card"><span class="cert-label">Magang</span><h3>Program Magang BRIN</h3><p>Badan Riset dan Inovasi Nasional · 2026</p><a class="btn btn-main" href="certificates/brin-magang-2026.pdf" download="Sertifikat-Magang-BRIN-2026.pdf">Unduh sertifikat ↓</a></article><article class="cert-card"><span class="cert-label">Pelatihan</span><h3>Menguasai Teknik Presentasi Ilmiah 3 Menit</h3><p>BRIN · 2026</p><a class="btn btn-main" href="certificates/brin-presentasi-ilmiah-2026.pdf" download="Sertifikat-Pelatihan-Presentasi-Ilmiah.pdf">Unduh sertifikat ↓</a></article><article class="cert-card"><span class="cert-label">Volunteer</span><h3>Social Media Campaign on Spreading Happiness and Positive Psychology</h3><p>Love & Light · 2025</p><a class="btn btn-main" href="certificates/volunteer-social-media-2025.pdf" download="Sertifikat-Volunteer-Media-Sosial.pdf">Unduh sertifikat ↓</a></article><article class="cert-card"><span class="cert-label">Webinar</span><h3>Mempersiapkan Diri Sebagai Engineer Teknik Kimia Untuk Menghadapi Industri 5.0</h3><p>Webinar keprofesian · 2024</p><a class="btn btn-main" href="certificates/webinar-engineer-industri-5-0-2024.pdf" download="Sertifikat-Webinar-Engineer-Industri-5-0.pdf">Unduh sertifikat ↓</a></article><article class="cert-card"><span class="cert-label">Back-End Development</span><h3>Belajar Back-End Pemula dengan JavaScript</h3><p>Dicoding · 2025</p><a class="btn btn-main" href="certificates/dicoding-backend-pemula-javascript-2025.pdf" download="Sertifikat-Dicoding-Backend-JavaScript.pdf">Unduh sertifikat ↓</a></article></div></div></section>
+    <section class="block" id="kontak"><div class="wrap contact"><div class="contact-intro"><div class="eyebrow">Mari terhubung</div><h2 style="font-size:clamp(2rem,4vw,3rem);line-height:1.1;letter-spacing:-.05em;margin:8px 0">Punya ide atau kesempatan?</h2><p>Silakan hubungi saya melalui kanal berikut. Saya terbuka untuk berkenalan, berdiskusi, dan berkolaborasi.</p></div><div class="contact-list"><a class="contact-card" href="mailto:nanadwipuspita10@gmail.com"><span class="contact-icon">✉</span><span><small>Email</small><strong>nanadwipuspita10@gmail.com</strong></span></a><a class="contact-card" href="https://instagram.com/ratnadwipspta_" target="_blank" rel="noopener noreferrer"><span class="contact-icon">◎</span><span><small>Instagram</small><strong>@ratnadwipspta_</strong></span></a><a class="contact-card" href="https://wa.me/62895803345030" target="_blank" rel="noopener noreferrer"><span class="contact-icon">◉</span><span><small>WhatsApp</small><strong>Chat langsung</strong></span></a><div class="contact-card disabled"><span class="contact-icon">in</span><span><small>LinkedIn</small><strong>Belum tersedia</strong></span></div><div class="contact-card disabled"><span class="contact-icon">⌘</span><span><small>GitHub</small><strong>Belum tersedia</strong></span></div></div></div></section>
+  </main>
+  <footer class="wrap footer"><span>© <span id="year"></span> Ratna Dwi Puspita</span><span>Dibuat dengan semangat belajar ✦</span></footer>
+  <script>document.getElementById('year').textContent=new Date().getFullYear();</script>
+</body>
+</html>
